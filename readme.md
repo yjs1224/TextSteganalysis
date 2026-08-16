@@ -1,3 +1,5 @@
+
+
 # 文本隐写分析 (linguistic steganalysis)
 
 
@@ -53,7 +55,7 @@ transformers 4.12
   - 或者也可以将“stego_txt”和“cover_txt”设置为None，设置“resplit"为False，并将数据集放在“csv_dir”所指示的文件路径中。放置的数据集应根据对比实验的需要，事先自行拆分为“train.csv”、“val.csv”和“test.csv”。
 - Previous sesy config is not the configs used in paper [SESY](https://ieeexplore.ieee.org/abstract/document/9591452). We have fixed it.
 - When using this repo for camparation, please carefully confirm whether the spliting of data set is the same. 
-  - You can reset the "split_ratio" in Dataset config. For example, if set it to 0.8, you will get 0.2 "test.csv", 0.2 "val.csv", and 0.6 "train. csv".
+  - You can reset the "split_ratio" in Dataset config. For example, if set it to 0.8, you will get 0.2 "test.csv", 0.2 "val.csv", and 0.6 "train.csv".
   - Or, you can set stego_txt and cover_txt as None, set "resplit" as False, and put your dataset in path "csv_dir". The dataset should beforehand be split into "train.csv", "val.csv" and "test.csv" by yourself.
 
 
